@@ -17,7 +17,7 @@ class ScenePreview(desc.CommandLineNode):
     parallelization = desc.Parallelization(blockSize=40)
     commandLineRange = "--rangeStart {rangeStart} --rangeSize {rangeBlockSize}"
 
-    category = "Utils"
+    category = "Rendering"
     documentation = """
 This node uses Blender to render a 3D model from every view of an SfMData.
 Each render matches the view's pinhole intrinsics (focal, principal point, pixel ratio) and its pose;
